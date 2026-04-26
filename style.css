@@ -19,9 +19,12 @@
   --error: #ef4444;
   --gradient-primary: linear-gradient(135deg, #00d9ff 0%, #6366f1 100%);
   --gradient-secondary: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+<<<<<<< HEAD
   --glass-bg: rgba(255, 255, 255, 0.055);
   --glass-border: rgba(255, 255, 255, 0.1);
   --shadow-accent: 0 20px 70px rgba(0, 217, 255, 0.16);
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 
   /* Typography */
   --font-primary: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI",
@@ -84,9 +87,12 @@
   --gradient-primary: linear-gradient(135deg, #0ea5e9 0%, #7c3aed 100%);
   --gradient-secondary: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);
   --gradient-light-bg: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+<<<<<<< HEAD
   --glass-bg: rgba(255, 255, 255, 0.72);
   --glass-border: rgba(15, 23, 42, 0.08);
   --shadow-accent: 0 20px 60px rgba(14, 165, 233, 0.14);
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 }
 
 /* Performance & Accessibility Base Styles */
@@ -822,7 +828,11 @@ body.high-dpi {
 .hero-description {
   font-size: 1.25rem;
   color: var(--text-secondary);
+<<<<<<< HEAD
   margin-bottom: var(--space-lg);
+=======
+  margin-bottom: var(--space-2xl);
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
   max-width: 600px;
   margin-left: auto;
   margin-right: auto;
@@ -842,6 +852,7 @@ body.high-dpi {
   color: var(--accent);
 }
 
+<<<<<<< HEAD
 .hero-signal-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -897,6 +908,8 @@ body.high-dpi {
   }
 }
 
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 .hero-cta {
   display: flex;
   gap: var(--space-lg);
@@ -1628,21 +1641,34 @@ section {
 
 .skills-categories {
   display: grid;
+<<<<<<< HEAD
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+=======
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
   gap: var(--space-xl);
 }
 
 .skill-category {
+<<<<<<< HEAD
   background:
     radial-gradient(circle at top right, rgba(0, 217, 255, 0.1), transparent 34%),
     var(--surface);
   border: 1px solid var(--glass-border);
   border-radius: 18px;
+=======
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--space-lg);
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
   padding: var(--space-xl);
   transition: all var(--transition-normal);
   position: relative;
   overflow: hidden;
+<<<<<<< HEAD
   box-shadow: 0 16px 50px rgba(0, 0, 0, 0.16);
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 }
 
 .skill-category::before {
@@ -1658,15 +1684,22 @@ section {
 }
 
 .skill-category:hover {
+<<<<<<< HEAD
   transform: translateY(-6px);
   box-shadow: var(--shadow-accent);
   border-color: rgba(0, 217, 255, 0.42);
+=======
+  transform: translateY(-8px);
+  box-shadow: 0 16px 64px rgba(0, 217, 255, 0.2);
+  border-color: var(--accent);
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 }
 
 .skill-category:hover::before {
   transform: scaleX(1);
 }
 
+<<<<<<< HEAD
 .light-mode .skill-category {
   background:
     radial-gradient(circle at top right, rgba(14, 165, 233, 0.08), transparent 34%),
@@ -1687,16 +1720,28 @@ section {
   font-size: 0.88rem;
   line-height: 1.5;
   margin-bottom: var(--space-lg);
+=======
+.category-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: var(--space-lg);
+  color: var(--text-primary);
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 }
 
 .skills-list {
   display: flex;
   flex-direction: column;
+<<<<<<< HEAD
   gap: var(--space-md);
+=======
+  gap: var(--space-lg);
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 }
 
 .skill-item {
   position: relative;
+<<<<<<< HEAD
   padding: var(--space-md);
   background: rgba(255, 255, 255, 0.035);
   border: 1px solid rgba(255, 255, 255, 0.06);
@@ -1716,6 +1761,8 @@ section {
 .light-mode .skill-item {
   background: rgba(15, 23, 42, 0.035);
   border-color: rgba(15, 23, 42, 0.06);
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 }
 
 .skill-name {
@@ -1727,6 +1774,7 @@ section {
 
 .skill-bar {
   position: relative;
+<<<<<<< HEAD
   height: 6px;
   background: rgba(255, 255, 255, 0.09);
   border-radius: 999px;
@@ -1745,6 +1793,21 @@ section {
   transition: width 1s ease-out;
   position: relative;
   box-shadow: 0 0 18px rgba(0, 217, 255, 0.35);
+=======
+  height: 8px;
+  background: var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.skill-progress {
+  height: 100%;
+  background: var(--gradient-primary);
+  border-radius: 4px;
+  width: 0%;
+  transition: width 1s ease-out;
+  position: relative;
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 }
 
 .skill-progress::after {
@@ -1812,6 +1875,7 @@ section {
 .project-card {
   position: relative;
   background: var(--surface-elevated);
+<<<<<<< HEAD
   border-radius: 20px;
   overflow: hidden;
   border: 1px solid var(--glass-border);
@@ -1819,6 +1883,14 @@ section {
   cursor: pointer;
   height: 400px;
   box-shadow: 0 18px 54px rgba(0, 0, 0, 0.18);
+=======
+  border-radius: var(--space-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: all var(--transition-normal);
+  cursor: pointer;
+  height: 400px;
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 }
 
 .project-card.magnetic {
@@ -1830,6 +1902,7 @@ section {
   box-shadow: 0 16px 64px rgba(0, 217, 255, 0.3);
 }
 
+<<<<<<< HEAD
 .project-card.featured,
 .project-card:nth-child(2) {
   border-color: rgba(0, 217, 255, 0.45);
@@ -1841,10 +1914,13 @@ section {
   box-shadow: 0 18px 44px rgba(15, 23, 42, 0.08);
 }
 
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 .project-image {
   position: relative;
   height: 100%;
   overflow: hidden;
+<<<<<<< HEAD
   background:
     radial-gradient(circle at 18% 18%, rgba(0, 217, 255, 0.18), transparent 30%),
     radial-gradient(circle at 86% 12%, rgba(99, 102, 241, 0.16), transparent 28%),
@@ -1881,6 +1957,15 @@ section {
 
 .project-image img {
   display: none;
+=======
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 }
 
 .project-card:hover .project-image img {
@@ -1895,16 +1980,26 @@ section {
   bottom: 0;
   background: linear-gradient(
     to bottom,
+<<<<<<< HEAD
     rgba(7, 12, 22, 0.2) 0%,
     rgba(7, 12, 22, 0.72) 58%,
     rgba(7, 12, 22, 0.95) 100%
+=======
+    transparent 0%,
+    rgba(0, 0, 0, 0.6) 60%,
+    rgba(0, 0, 0, 0.9) 100%
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
   );
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
   padding: var(--space-xl);
+<<<<<<< HEAD
   opacity: 1;
   z-index: 1;
+=======
+  opacity: 0;
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
   transition: opacity var(--transition-normal);
 }
 
@@ -1912,6 +2007,7 @@ section {
   opacity: 1;
 }
 
+<<<<<<< HEAD
 .project-kicker {
   display: inline-flex;
   align-items: center;
@@ -1934,6 +2030,13 @@ section {
   color: white;
   margin-bottom: var(--space-sm);
   line-height: 1.25;
+=======
+.project-info h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: var(--space-sm);
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 }
 
 .project-info p {
@@ -1962,12 +2065,18 @@ section {
 .project-cta {
   display: flex;
   align-items: center;
+<<<<<<< HEAD
   width: fit-content;
   gap: var(--space-sm);
   color: white;
   font-weight: 600;
   text-decoration: none;
   padding-top: var(--space-xs);
+=======
+  gap: var(--space-sm);
+  color: white;
+  font-weight: 600;
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 }
 
 .arrow-circle {
@@ -2002,6 +2111,7 @@ section {
   opacity: 0.5;
 }
 
+<<<<<<< HEAD
 @media (max-width: 768px) {
   .projects-gallery {
     grid-template-columns: 1fr;
@@ -2022,6 +2132,8 @@ section {
   }
 }
 
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 /* Experience Section */
 .experience {
   background: var(--background);
@@ -2360,6 +2472,7 @@ section {
   color: var(--accent);
 }
 
+<<<<<<< HEAD
 .copy-email-btn {
   display: inline-flex;
   align-items: center;
@@ -2386,6 +2499,8 @@ section {
   border-color: rgba(0, 217, 255, 0.48);
 }
 
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 .item-glow {
   position: absolute;
   top: 0;
@@ -2833,6 +2948,7 @@ section {
   );
 }
 
+<<<<<<< HEAD
 .back-to-top {
   position: fixed;
   right: var(--space-lg);
@@ -2876,6 +2992,8 @@ section {
   box-shadow: 0 16px 40px var(--shadow-light);
 }
 
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 @media (max-width: 768px) {
   .footer-content {
     grid-template-columns: 1fr;

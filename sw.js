@@ -1,13 +1,21 @@
 // sw.js - Service Worker for Enhanced Portfolio
+<<<<<<< HEAD
 const CACHE_NAME = "portfolio-v1.0.1";
+=======
+const CACHE_NAME = "portfolio-v1.0.0";
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
 const urlsToCache = [
   "/",
   "/index.html",
   "/style.css",
   "/script.js",
   // Add your assets
+<<<<<<< HEAD
   "/assets/myphoto.jpg",
   "/assets/Souvik_Resume.pdf",
+=======
+  "/assets/images/hero-bg.jpg",
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
   "/assets/music/portfolio-song.mp3",
   // Add critical external resources if needed
 ];

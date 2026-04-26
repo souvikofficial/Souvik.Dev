@@ -363,8 +363,11 @@ class AccessibilityManager {
   }
 
   setupLiveRegions() {
+<<<<<<< HEAD
     if (document.getElementById("announcements")) return;
 
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
     const liveRegion = document.createElement("div");
     liveRegion.id = "announcements";
     liveRegion.setAttribute("aria-live", "polite");
@@ -379,8 +382,11 @@ class AccessibilityManager {
   }
 
   createSkipLinks() {
+<<<<<<< HEAD
     if (document.querySelector(".skip-links")) return;
 
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
     const skipLinks = document.createElement("div");
     skipLinks.className = "skip-links";
     skipLinks.innerHTML = `
@@ -734,11 +740,16 @@ class EnhancedPortfolioApp {
     this.setupMobileMenu();
     this.setupNavigation();
     this.setupScrollProgress();
+<<<<<<< HEAD
     this.setupBackToTop();
     this.setupContactForm();
     this.setupCopyEmail();
     this.setupProjectFilter();
     this.setupProjectCardLinks();
+=======
+    this.setupContactForm();
+    this.setupProjectFilter();
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
     this.setupMusicPlayer();
 
     // Setup enhanced features
@@ -993,6 +1004,7 @@ class EnhancedPortfolioApp {
     });
   }
 
+<<<<<<< HEAD
   setupBackToTop() {
     const backToTop = document.getElementById("backToTop");
     if (!backToTop) return;
@@ -1012,6 +1024,8 @@ class EnhancedPortfolioApp {
     toggleBackToTop();
   }
 
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
   // Enhanced Contact Form with YOUR EmailJS credentials
   setupContactForm() {
     const form = document.getElementById("contactForm");
@@ -1091,6 +1105,7 @@ class EnhancedPortfolioApp {
     this.setupFloatingLabels(form);
   }
 
+<<<<<<< HEAD
   setupCopyEmail() {
     const copyButtons = document.querySelectorAll(".copy-email-btn");
 
@@ -1131,6 +1146,8 @@ class EnhancedPortfolioApp {
     });
   }
 
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
   // Enhanced Form Validation
   validateForm(data) {
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -1291,6 +1308,7 @@ class EnhancedPortfolioApp {
     });
   }
 
+<<<<<<< HEAD
   setupProjectCardLinks() {
     const projectCards = document.querySelectorAll(".project-card");
 
@@ -1313,6 +1331,8 @@ class EnhancedPortfolioApp {
     });
   }
 
+=======
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
   // Enhanced Music Player
   setupMusicPlayer() {
     const audio = document.getElementById("backgroundMusic");
@@ -2058,7 +2078,11 @@ console.log(
   "color: #6366f1; font-size: 16px; font-weight: 600;"
 );
 console.log(
+<<<<<<< HEAD
   "%c💼 Full-Stack Developer building real-time MERN systems",
+=======
+  "%c💼 Full-Stack Developer & Data Scientist from IIT Madras",
+>>>>>>> 353d1567a89467567d9d4b302591fa0fcde19f85
   "color: #10b981; font-size: 14px; font-weight: 500;"
 );
 console.log(
