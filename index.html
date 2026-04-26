@@ -1,0 +1,1567 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Souvik Ghosh - Full-Stack Web Developer</title>
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Souvik Ghosh - Full-Stack Web Developer from IIT Madras. Building real-world MERN stack applications, real-time systems, and scalable web products."
+    />
+    <meta
+      name="keywords"
+      content="Full-Stack Web Developer, MERN Stack, React, Node.js, Express.js, MongoDB, WebSocket, Socket.IO, IIT Madras"
+    />
+    <meta name="author" content="Souvik Ghosh" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta
+      property="og:title"
+      content="Souvik Ghosh - Full-Stack Web Developer"
+    />
+    <meta
+      property="og:description"
+      content="Full-stack developer building MERN stack applications, real-time systems, and scalable web products."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://souvikghosh.dev" />
+    <meta
+      property="og:image"
+      content="https://souvikghosh.dev/assets/images/og-image.jpg"
+    />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Souvik Ghosh - Full-Stack Web Developer"
+    />
+    <meta
+      name="twitter:description"
+      content="Full-stack developer building MERN stack applications, real-time systems, and scalable web products."
+    />
+    <meta
+      name="twitter:image"
+      content="https://souvikghosh.dev/assets/images/twitter-card.jpg"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Loading with Performance Optimization -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="script.js" as="script" />
+    <link rel="preload" href="style.css" as="style" />
+
+    <!-- 3D Model and Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.152.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.152.0/examples/js/controls/OrbitControls.js"></script>
+
+    <!-- GSAP for enhanced animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+
+    <!-- EmailJS for contact form -->
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Souvik Ghosh",
+        "jobTitle": "Full-Stack Web Developer",
+        "url": "https://souvikghosh.dev",
+        "email": "souvikghosh6392@gmail.com",
+        "telephone": "+917003058672",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kolkata",
+          "addressRegion": "West Bengal",
+          "addressCountry": "India"
+        },
+        "alumniOf": {
+          "@type": "Organization",
+          "name": "Indian Institute of Technology Madras"
+        },
+        "sameAs": [
+          "https://github.com/souvikofficial",
+          "https://www.linkedin.com/in/souvikghosh19"
+        ]
+      }
+    </script>
+  </head>
+
+  <body class="dark-mode">
+    <!-- Skip Links for Accessibility -->
+    <div class="skip-links">
+      <a href="#main-content" class="skip-link">Skip to main content</a>
+      <a href="#navigation" class="skip-link">Skip to navigation</a>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+      <div class="scroll-progress-bar" id="scrollProgress"></div>
+      <div class="scroll-percentage" id="scrollPercentage">0%</div>
+    </div>
+
+    <!-- Enhanced Navigation -->
+    <nav
+      class="navbar"
+      id="navigation"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="nav-container">
+        <div class="nav-brand">
+          <div class="brand-logo">
+            <span class="logo-icon" aria-hidden="true">⚡</span>
+            <span class="brand-text">Souvik Ghosh</span>
+          </div>
+        </div>
+
+        <ul class="nav-menu" role="menubar">
+          <li role="none">
+            <a href="#about" class="nav-link" role="menuitem">About</a>
+          </li>
+          <li role="none">
+            <a href="#skills" class="nav-link" role="menuitem">Skills</a>
+          </li>
+          <li role="none">
+            <a href="#projects" class="nav-link" role="menuitem">Projects</a>
+          </li>
+          <li role="none">
+            <a href="#experience" class="nav-link" role="menuitem"
+              >Experience</a
+            >
+          </li>
+          <li role="none">
+            <a href="#education" class="nav-link" role="menuitem">Education</a>
+          </li>
+          <li role="none">
+            <a href="#contact" class="nav-link" role="menuitem">Contact</a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle theme"
+            aria-pressed="false"
+          >
+            <span class="theme-icon" aria-hidden="true">🌙</span>
+          </button>
+          <a href="#contact" class="btn-get-template">
+            <span>Hire Me</span>
+            <div class="btn-glow" aria-hidden="true"></div>
+          </a>
+        </div>
+
+        <button
+          class="mobile-toggle"
+          id="mobileToggle"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="nav-blur" aria-hidden="true"></div>
+
+      <!-- Mobile Menu -->
+      <div class="mobile-menu" id="mobileMenu" role="menu" aria-hidden="true">
+        <ul>
+          <li>
+            <a href="#about" class="mobile-nav-link" role="menuitem">About</a>
+          </li>
+          <li>
+            <a href="#skills" class="mobile-nav-link" role="menuitem">Skills</a>
+          </li>
+          <li>
+            <a href="#projects" class="mobile-nav-link" role="menuitem"
+              >Projects</a
+            >
+          </li>
+          <li>
+            <a href="#experience" class="mobile-nav-link" role="menuitem"
+              >Experience</a
+            >
+          </li>
+          <li>
+            <a href="#education" class="mobile-nav-link" role="menuitem"
+              >Education</a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="mobile-nav-link" role="menuitem"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Enhanced Hero Section -->
+    <section id="hero" class="hero" data-lazy-load="heavy-animation">
+      <div class="container">
+        <div class="hero-content" id="main-content">
+          <!-- Floating Status Badge -->
+          <div class="status-badge floating" role="status" aria-live="polite">
+            <div class="status-dot pulsing" aria-hidden="true"></div>
+            <span>Open to Internship & Freelance Work</span>
+            <div class="badge-glow" aria-hidden="true"></div>
+          </div>
+
+          <!-- Enhanced Main Heading -->
+          <h1 class="hero-title">
+            <span class="title-line typing-text" data-text="Souvik Ghosh"
+              >Souvik Ghosh</span
+            >
+            <span
+              class="title-line highlight gradient-text"
+              data-text="Full-Stack Developer | Real-Time Systems | MERN Stack"
+            >
+              Full-Stack Developer | Real-Time Systems | MERN Stack
+            </span>
+          </h1>
+
+          <!-- Enhanced Description -->
+          <p class="hero-description">
+            Computer Science student at
+            <span class="highlight-text">IIT Madras</span> building
+            <span class="highlight-text">full-stack web applications</span>,
+            <span class="highlight-text">real-time systems</span>, and
+            scalable MERN products with React, Node.js, Express, and MongoDB.
+          </p>
+
+          <div class="hero-signal-grid" aria-label="Core strengths">
+            <div class="hero-signal">
+              <span class="signal-value">Realtime</span>
+              <span class="signal-label">WebSocket, Socket.IO, MQTT</span>
+            </div>
+            <div class="hero-signal">
+              <span class="signal-value">Full-Stack</span>
+              <span class="signal-label">React, Node, APIs, Databases</span>
+            </div>
+            <div class="hero-signal">
+              <span class="signal-value">Product UI</span>
+              <span class="signal-label">Dashboards, directories, tools</span>
+            </div>
+          </div>
+
+          <!-- Enhanced CTA Buttons -->
+          <div class="hero-cta">
+            <a
+              href="#contact"
+              class="btn-primary enhanced"
+              aria-describedby="cta-description"
+            >
+              <span class="btn-text">Let's Connect</span>
+              <div class="btn-bg" aria-hidden="true"></div>
+              <div class="btn-shine" aria-hidden="true"></div>
+              <div class="btn-ripple" aria-hidden="true"></div>
+            </a>
+            <a href="#projects" class="btn-secondary enhanced">
+              <span class="btn-text">View Projects</span>
+              <svg
+                class="btn-arrow"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path
+                  d="M7 17L17 7M17 7H7M17 7V17"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <div class="btn-border-glow" aria-hidden="true"></div>
+            </a>
+            <a
+              href="assets/Souvik_Resume.pdf"
+              class="btn-secondary enhanced"
+              download
+              aria-label="Download Souvik Ghosh resume"
+            >
+              <span class="btn-text">Resume</span>
+              <svg
+                class="btn-arrow"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 3V15M12 15L7 10M12 15L17 10M5 21H19"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <div class="btn-border-glow" aria-hidden="true"></div>
+            </a>
+          </div>
+          <div id="cta-description" class="sr-only">
+            Contact me for collaboration opportunities
+          </div>
+
+          <!-- Enhanced Scroll Indicator -->
+          <div
+            class="scroll-indicator enhanced"
+            role="button"
+            tabindex="0"
+            aria-label="Scroll to explore portfolio"
+          >
+            <div class="scroll-text">
+              <span>Explore</span>
+              <span>Portfolio</span>
+            </div>
+            <div class="scroll-visual" aria-hidden="true">
+              <div class="scroll-circle">
+                <div class="scroll-dot"></div>
+              </div>
+              <div class="scroll-line-animated"></div>
+            </div>
+          </div>
+
+          <!-- Floating Tech Logos -->
+          <div class="partner-logos floating-logos" aria-hidden="true">
+            <div class="logo-orbit">
+              <div class="logo-item orbit-1 parallax-element">React</div>
+              <div class="logo-item orbit-2 parallax-element">Next.js</div>
+              <div class="logo-item orbit-3 parallax-element">MongoDB</div>
+              <div class="logo-item orbit-4 parallax-element">Node.js</div>
+              <div class="logo-item orbit-5 parallax-element">Socket.IO</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Enhanced Background -->
+        <div class="hero-bg enhanced" aria-hidden="true">
+          <div class="bg-mesh"></div>
+          <div class="bg-orbs">
+            <div class="orb orb-1 parallax-element"></div>
+            <div class="orb orb-2 parallax-element"></div>
+            <div class="orb orb-3 parallax-element"></div>
+          </div>
+          <div class="bg-particles" data-lazy-load="particles"></div>
+          <div class="bg-gradient-enhanced"></div>
+        </div>
+
+        <!-- 3D Model Container -->
+        <div
+          id="threejs-container"
+          data-lazy-load="3d-model"
+          aria-hidden="true"
+        ></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about enhanced">
+      <div class="container">
+        <div class="section-header enhanced">
+          <div class="section-label">Get to Know Me</div>
+          <h2 class="section-title">
+            <span class="title-word">About</span>
+            <span class="title-word highlight">Me</span>
+          </h2>
+        </div>
+
+        <div class="about-content">
+          <div class="about-text">
+            <p class="about-intro">
+              I'm a passionate Computer Science student at
+              <strong>IIT Madras</strong> pursuing a BS in Data Science, with a
+              strong foundation in full-stack web development and product
+              engineering.
+            </p>
+            <p>
+              My journey in technology spans across multiple domains - from
+              building responsive MERN applications to shipping real-time
+              systems with WebSocket technology. I focus on practical product
+              features, reliable backends, and clean interfaces that users can
+              move through quickly.
+            </p>
+            <p>
+              Currently maintaining a <strong>CGPA of 6.3/10</strong> at IIT
+              Madras and previously achieved <strong>7.8/10</strong> during my
+              BSc in Computer Science at Acharya Jagadish Chandra Bose College.
+              I also keep sharpening product thinking through job simulations
+              and hands-on builds.
+            </p>
+
+            <div class="stats-grid">
+              <div class="stat-item">
+                <div class="stat-number" data-count="15">15+</div>
+                <div class="stat-label">Projects Completed</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number" data-count="2">2+</div>
+                <div class="stat-label">Years Experience</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number" data-count="8">8+</div>
+                <div class="stat-label">Technologies</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number" data-count="100">100%</div>
+                <div class="stat-label">Dedication</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-image">
+            <div class="image-container">
+              <img
+                src="assets/myphoto.jpg"
+                alt="Souvik Ghosh - Full-Stack Web Developer"
+                width="360"
+                height="530"
+              />
+
+              <div class="image-overlay" aria-hidden="true">
+                <div class="overlay-content">
+                  <div class="coding-animation">
+                    <div class="code-line"></div>
+                    <div class="code-line"></div>
+                    <div class="code-line"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced Skills Section -->
+    <section id="skills" class="services enhanced">
+      <div class="container">
+        <div class="section-header enhanced">
+          <div class="section-label">Technical Expertise</div>
+          <h2 class="section-title">
+            <span class="title-word">My</span>
+            <span class="title-word highlight">Skills</span>
+          </h2>
+        </div>
+
+        <div class="skills-categories">
+          <div class="skill-category" tabindex="0">
+            <h3 class="category-title">Frontend Development</h3>
+            <p class="category-meta">Interfaces, dashboards, responsive UX</p>
+            <div class="skills-list">
+              <div class="skill-item">
+                <span class="skill-name">HTML5</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="95"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="HTML5 skill level: 95%"
+                >
+                  <div class="skill-progress" style="--progress: 95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">CSS3</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="92"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="CSS3 skill level: 92%"
+                >
+                  <div class="skill-progress" style="--progress: 92%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">JavaScript</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="90"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="JavaScript skill level: 90%"
+                >
+                  <div class="skill-progress" style="--progress: 90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">React.js</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="85"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="React.js skill level: 85%"
+                >
+                  <div class="skill-progress" style="--progress: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Next.js</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="82"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Next.js skill level: 82%"
+                >
+                  <div class="skill-progress" style="--progress: 82%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category" tabindex="0">
+            <h3 class="category-title">Backend Development</h3>
+            <p class="category-meta">APIs, services, real-time data flow</p>
+            <div class="skills-list">
+              <div class="skill-item">
+                <span class="skill-name">Node.js</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="88"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Node.js skill level: 88%"
+                >
+                  <div class="skill-progress" style="--progress: 88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Express.js</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="85"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Express.js skill level: 85%"
+                >
+                  <div class="skill-progress" style="--progress: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Flask</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="76"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Flask skill level: 76%"
+                >
+                  <div class="skill-progress" style="--progress: 76%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">FastAPI</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="72"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="FastAPI skill level: 72%"
+                >
+                  <div class="skill-progress" style="--progress: 72%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Python</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="62"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Python skill level: 62%"
+                >
+                  <div class="skill-progress" style="--progress: 62%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category" tabindex="0">
+            <h3 class="category-title">Databases</h3>
+            <p class="category-meta">Persistent data, caching, SQL and NoSQL</p>
+            <div class="skills-list">
+              <div class="skill-item">
+                <span class="skill-name">MongoDB</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="80"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="MongoDB skill level: 80%"
+                >
+                  <div class="skill-progress" style="--progress: 80%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">PostgreSQL</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="78"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="PostgreSQL skill level: 78%"
+                >
+                  <div class="skill-progress" style="--progress: 78%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">MySQL</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="82"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="MySQL skill level: 82%"
+                >
+                  <div class="skill-progress" style="--progress: 82%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Redis</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="70"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Redis skill level: 70%"
+                >
+                  <div class="skill-progress" style="--progress: 70%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category" tabindex="0">
+            <h3 class="category-title">Tools & Technologies</h3>
+            <p class="category-meta">Version control, realtime, API workflow</p>
+            <div class="skills-list">
+              <div class="skill-item">
+                <span class="skill-name">Git</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="90"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Git skill level: 90%"
+                >
+                  <div class="skill-progress" style="--progress: 90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">GitHub</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="88"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="GitHub skill level: 88%"
+                >
+                  <div class="skill-progress" style="--progress: 88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">WebSocket/Socket.IO</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="78"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="WebSocket/Socket.IO skill level: 78%"
+                >
+                  <div class="skill-progress" style="--progress: 78%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">REST APIs</span>
+                <div
+                  class="skill-bar"
+                  role="progressbar"
+                  aria-valuenow="84"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="REST APIs skill level: 84%"
+                >
+                  <div class="skill-progress" style="--progress: 84%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced Projects Gallery -->
+    <section id="projects" class="projects enhanced">
+      <div class="container">
+        <div class="section-header enhanced">
+          <div class="section-label">Featured Work</div>
+          <h2 class="section-title">
+            <span class="title-word">My</span>
+            <span class="title-word highlight">Projects</span>
+          </h2>
+        </div>
+
+        <!-- Project Filters -->
+        <div
+          class="project-filters"
+          role="tablist"
+          aria-label="Project categories"
+        >
+          <button
+            class="filter-btn active"
+            data-filter="all"
+            role="tab"
+            aria-selected="true"
+            aria-controls="projects-gallery"
+          >
+            All
+          </button>
+          <button
+            class="filter-btn"
+            data-filter="web"
+            role="tab"
+            aria-selected="false"
+            aria-controls="projects-gallery"
+          >
+            Web
+          </button>
+          <button
+            class="filter-btn"
+            data-filter="data"
+            role="tab"
+            aria-selected="false"
+            aria-controls="projects-gallery"
+          >
+            Product
+          </button>
+          <button
+            class="filter-btn"
+            data-filter="mern"
+            role="tab"
+            aria-selected="false"
+            aria-controls="projects-gallery"
+          >
+            MERN
+          </button>
+          <button
+            class="filter-btn"
+            data-filter="featured"
+            role="tab"
+            aria-selected="false"
+            aria-controls="projects-gallery"
+          >
+            Featured
+          </button>
+        </div>
+
+        <div
+          class="projects-gallery enhanced"
+          id="projects-gallery"
+          role="tabpanel"
+        >
+          <article
+            class="project-card magnetic featured web"
+            data-project="1"
+            tabindex="0"
+            aria-labelledby="project-title-0"
+          >
+            <div class="project-image">
+              <div class="project-overlay">
+                <div class="project-info">
+                  <div class="project-kicker">Featured System</div>
+                  <h3 id="project-title-0">
+                    offLink — Offline-First Location Tracking System
+                  </h3>
+                  <p>
+                    Offline-first location tracking system designed for
+                    unreliable networks. Features a mobile data collection app
+                    and a real-time web dashboard for monitoring and sync.
+                  </p>
+                  <div class="tech-stack">
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">WebSocket</span>
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Offline Sync</span>
+                  </div>
+                </div>
+                <a
+                  class="project-cta"
+                  href="https://github.com/souvikofficial/offLink"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View offLink on GitHub"
+                >
+                  <span>View on GitHub</span>
+                  <div class="arrow-circle" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24">
+                      <path
+                        d="M7 17L17 7M17 7H7M17 7V17"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </div>
+                </a>
+              </div>
+              <div class="project-glow" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <article
+            class="project-card magnetic data python"
+            data-project="2"
+            tabindex="0"
+            aria-labelledby="project-title-1"
+          >
+            <div class="project-image">
+              <div class="project-overlay">
+                <div class="project-info">
+                  <div class="project-kicker">Analytics Dashboard</div>
+                  <h3 id="project-title-1">
+                    LinerC — Real-Time Payment Analytics Dashboard
+                  </h3>
+                  <p>
+                    Modern analytics dashboard for stablecoin-based payments
+                    built with Next.js. Focused on real-time data
+                    visualization, performance, and premium UI/UX.
+                  </p>
+                  <div class="tech-stack">
+                    <span class="tech-tag">Next.js</span>
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Analytics</span>
+                    <span class="tech-tag">Dashboard</span>
+                  </div>
+                </div>
+                <a
+                  class="project-cta"
+                  href="https://github.com/souvikofficial/LinerC"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View LinerC on GitHub"
+                >
+                  <span>View on GitHub</span>
+                  <div class="arrow-circle" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24">
+                      <path
+                        d="M7 17L17 7M17 7H7M17 7V17"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </div>
+                </a>
+              </div>
+              <div class="project-glow" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <article
+            class="project-card magnetic web mern"
+            data-project="3"
+            tabindex="0"
+            aria-labelledby="project-title-2"
+          >
+            <div class="project-image">
+              <div class="project-overlay">
+                <div class="project-info">
+                  <div class="project-kicker">Realtime App</div>
+                  <h3 id="project-title-2">Real-Time Location Tracker</h3>
+                  <p>
+                    Multi-user live location tracking app using WebSockets
+                    with interactive map visualization and low-latency updates.
+                  </p>
+                  <div class="tech-stack">
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Socket.IO</span>
+                    <span class="tech-tag">Leaflet</span>
+                    <span class="tech-tag">JavaScript</span>
+                  </div>
+                </div>
+                <a
+                  class="project-cta"
+                  href="https://github.com/souvikofficial/RealTime-Location-Tracker"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Real-Time Location Tracker on GitHub"
+                >
+                  <span>View on GitHub</span>
+                  <div class="arrow-circle" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24">
+                      <path
+                        d="M7 17L17 7M17 7H7M17 7V17"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </div>
+                </a>
+              </div>
+              <div class="project-glow" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <article
+            class="project-card magnetic data python"
+            data-project="4"
+            tabindex="0"
+            aria-labelledby="project-title-3"
+          >
+            <div class="project-image">
+              <div class="project-overlay">
+                <div class="project-info">
+                  <div class="project-kicker">Product Directory</div>
+                  <h3 id="project-title-3">
+                    Startup Directory — Top Funded Startups
+                  </h3>
+                  <p>
+                    Curated directory of 200 funded startups with structured
+                    data and clean UI for fast exploration and filtering.
+                  </p>
+                  <div class="tech-stack">
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Data</span>
+                    <span class="tech-tag">UI</span>
+                  </div>
+                </div>
+                <a
+                  class="project-cta"
+                  href="https://github.com/souvikofficial/startup-directory"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Startup Directory on GitHub"
+                >
+                  <span>View on GitHub</span>
+                  <div class="arrow-circle" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24">
+                      <path
+                        d="M7 17L17 7M17 7H7M17 7V17"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      />
+                    </svg>
+                  </div>
+                </a>
+              </div>
+              <div class="project-glow" aria-hidden="true"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience enhanced">
+      <div class="container">
+        <div class="section-header enhanced">
+          <div class="section-label">Professional Journey</div>
+          <h2 class="section-title">
+            <span class="title-word">Work</span>
+            <span class="title-word highlight">Experience</span>
+          </h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Frontend Developer Intern</h3>
+                <span class="timeline-company">Flostat</span>
+                <time class="timeline-date" datetime="2025-09/2025-12"
+                  >September 2025 - December 2025</time
+                >
+              </div>
+              <p class="timeline-description">
+                Developed an internal dashboard for real-time IoT device
+                monitoring and control. Built React and TypeScript interfaces
+                for live device streams, integrated MQTT and REST APIs for
+                low-latency updates, and converted product wireframes into
+                modular, reusable components.
+              </p>
+              <div class="timeline-skills">
+                <span class="skill-tag">React.js</span>
+                <span class="skill-tag">TypeScript</span>
+                <span class="skill-tag">MQTT</span>
+                <span class="skill-tag">REST APIs</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Freelance Full-Stack Developer</h3>
+                <span class="timeline-company">Self-Employed</span>
+                <time class="timeline-date" datetime="2023"
+                  >2023 - Present</time
+                >
+              </div>
+              <p class="timeline-description">
+                Built and deployed full-stack web applications using MERN
+                stack. Developed real-time features using WebSocket for live
+                data systems. Designed responsive, user-focused interfaces with
+                scalable backend architecture. Focused on performance,
+                reliability, and clean component-based design.
+              </p>
+              <div class="timeline-skills">
+                <span class="skill-tag">React.js</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">MongoDB</span>
+                <span class="skill-tag">Express.js</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education enhanced">
+      <div class="container">
+        <div class="section-header enhanced">
+          <div class="section-label">Academic Background</div>
+          <h2 class="section-title">
+            <span class="title-word">Education &</span>
+            <span class="title-word highlight">Certifications</span>
+          </h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="education-card" tabindex="0">
+            <div class="education-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 3L1 9L12 15L21 12.09V17H23V9M5 13.18V17.18L12 21L19 17.18V13.18L12 17L5 13.18Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div class="education-content">
+              <h3>BS in Data Science</h3>
+              <h4>Indian Institute of Technology Madras</h4>
+              <div class="education-details">
+                <time class="education-date" datetime="2024/2028"
+                  >2024 - 2028 (Expected)</time
+                >
+                <span class="education-gpa">CGPA: 6.3/10</span>
+              </div>
+              <p>
+                Pursuing a technical foundation in programming, statistics,
+                systems thinking, and applied problem solving that supports
+                scalable web product development.
+              </p>
+            </div>
+          </article>
+
+          <article class="education-card" tabindex="0">
+            <div class="education-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 3L1 9L12 15L21 12.09V17H23V9M5 13.18V17.18L12 21L19 17.18V13.18L12 17L5 13.18Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div class="education-content">
+              <h3>BSc in Computer Science</h3>
+              <h4>Acharya Jagadish Chandra Bose College</h4>
+              <div class="education-details">
+                <time class="education-date" datetime="2023/2024"
+                  >2023 - 2024</time
+                >
+                <span class="education-gpa">CGPA: 7.8/10</span>
+              </div>
+              <p>
+                Built strong foundation in computer science fundamentals
+                including programming, algorithms, data structures, and software
+                engineering principles.
+              </p>
+            </div>
+          </article>
+
+          <article class="education-card" tabindex="0">
+            <div class="education-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M9 12L11 14L15 10M21 12C21 16.97 16.97 21 12 21C7.03 21 3 16.97 3 12C3 7.03 7.03 3 12 3C16.97 3 21 7.03 21 12Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div class="education-content">
+              <h3>Professional Job Simulation</h3>
+              <h4>Accenture - Job Simulation</h4>
+              <div class="education-details">
+                <time class="education-date" datetime="2024-08"
+                  >August 2024</time
+                >
+                <span class="education-grade">Completed</span>
+              </div>
+              <p>
+                Practical training in business problem solving, stakeholder
+                communication, and structured delivery for real-world product
+                scenarios.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced Contact Section -->
+    <section id="contact" class="contact enhanced">
+      <div class="container">
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="section-label">Get In Touch</div>
+            <h2 class="section-title">
+              <span class="title-word">Let's Create</span>
+              <span class="title-word highlight">Something Amazing</span>
+            </h2>
+            <p class="contact-description">
+              Ready to bring your ideas to life? I'm available for freelance
+              projects, internships, and full-time opportunities. Let's discuss
+              how we can work together to build innovative solutions.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Email</strong><br />
+                  <a href="mailto:souvikghosh6392@gmail.com"
+                    >souvikghosh6392@gmail.com</a
+                  >
+                  <button
+                    type="button"
+                    class="copy-email-btn"
+                    data-email="souvikghosh6392@gmail.com"
+                    aria-label="Copy email address"
+                  >
+                    Copy email
+                  </button>
+                </div>
+                <div class="item-glow" aria-hidden="true"></div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Phone</strong><br />
+                  <a href="tel:+917003058672">+91 7003058672</a>
+                </div>
+                <div class="item-glow" aria-hidden="true"></div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path
+                      d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22S19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9S10.62 6.5 12 6.5S14.5 7.62 14.5 9S13.38 11.5 12 11.5Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Location</strong><br />
+                  Kolkata, West Bengal, India
+                </div>
+                <div class="item-glow" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/souvikofficial"
+                class="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit my GitHub profile"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 0C5.374 0 0 5.373 0 12C0 17.302 3.438 21.8 8.207 23.387C8.806 23.498 9 23.126 9 22.81V20.576C5.662 21.302 4.967 19.16 4.967 19.16C4.421 17.773 3.634 17.404 3.634 17.404C2.545 16.659 3.717 16.675 3.717 16.675C4.922 16.759 5.556 17.912 5.556 17.912C6.626 19.746 8.363 19.216 9.048 18.909C9.155 18.134 9.466 17.604 9.81 17.305C7.145 17 4.343 15.971 4.343 11.374C4.343 10.063 4.812 8.993 5.579 8.153C5.455 7.85 5.044 6.629 5.696 4.977C5.696 4.977 6.704 4.655 8.997 6.207C9.954 5.941 10.98 5.808 12 5.803C13.02 5.808 14.047 5.941 15.006 6.207C17.297 4.655 18.303 4.977 18.303 4.977C18.956 6.63 18.545 7.851 18.421 8.153C19.191 8.993 19.656 10.064 19.656 11.374C19.656 15.983 16.849 16.998 14.177 17.295C14.607 17.667 15 18.397 15 19.517V22.81C15 23.129 15.192 23.504 15.801 23.386C20.566 21.797 24 17.3 24 12C24 5.373 18.627 0 12 0Z"
+                    fill="currentColor"
+                  />
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/souvikghosh19"
+                class="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit my LinkedIn profile"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20.447 20.452H16.893V14.883C16.893 13.555 16.866 11.846 15.041 11.846C13.188 11.846 12.905 13.291 12.905 14.785V20.452H9.351V9H12.765V10.561H12.811C13.288 9.661 14.448 8.711 16.181 8.711C19.782 8.711 20.448 11.081 20.448 14.166V20.452H20.447ZM5.337 7.433C4.193 7.433 3.274 6.507 3.274 5.368C3.274 4.23 4.194 3.305 5.337 3.305C6.477 3.305 7.401 4.23 7.401 5.368C7.401 6.507 6.476 7.433 5.337 7.433ZM7.119 20.452H3.555V9H7.119V20.452ZM22.225 0H1.771C0.792 0 0 0.774 0 1.729V22.271C0 23.227 0.792 24 1.771 24H22.222C23.2 24 24 23.227 24 22.271V1.729C24 0.774 23.2 0 22.222 0H22.225Z"
+                    fill="currentColor"
+                  />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <form class="enhanced-form" id="contactForm" novalidate>
+              <h3>Send me a message</h3>
+              <div class="form-group floating-label">
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  aria-describedby="name-error"
+                />
+                <label for="name">Your Name</label>
+                <div class="input-line" aria-hidden="true"></div>
+                <div
+                  id="name-error"
+                  class="error-message sr-only"
+                  role="alert"
+                ></div>
+              </div>
+              <div class="form-group floating-label">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  aria-describedby="email-error"
+                />
+                <label for="email">Your Email</label>
+                <div class="input-line" aria-hidden="true"></div>
+                <div
+                  id="email-error"
+                  class="error-message sr-only"
+                  role="alert"
+                ></div>
+              </div>
+              <div class="form-group floating-label">
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  aria-describedby="subject-error"
+                />
+                <label for="subject">Subject</label>
+                <div class="input-line" aria-hidden="true"></div>
+                <div
+                  id="subject-error"
+                  class="error-message sr-only"
+                  role="alert"
+                ></div>
+              </div>
+              <div class="form-group floating-label">
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  aria-describedby="message-error"
+                ></textarea>
+                <label for="message">Your Message</label>
+                <div class="input-line" aria-hidden="true"></div>
+                <div
+                  id="message-error"
+                  class="error-message sr-only"
+                  role="alert"
+                ></div>
+              </div>
+              <button
+                type="submit"
+                class="btn-submit enhanced"
+                aria-describedby="submit-status"
+              >
+                <span class="btn-text">Send Message</span>
+                <div class="btn-loader" aria-hidden="true">
+                  <div class="loader-circle"></div>
+                </div>
+                <div class="btn-success" aria-hidden="true">✓</div>
+                <div class="btn-bg" aria-hidden="true"></div>
+              </button>
+              <div
+                id="submit-status"
+                class="sr-only"
+                role="status"
+                aria-live="polite"
+              ></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Enhanced Footer -->
+    <footer class="footer enhanced" role="contentinfo">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="brand-logo large">
+              <span class="logo-icon" aria-hidden="true">⚡</span>
+              <span class="brand-text">Souvik Ghosh</span>
+            </div>
+            <p>
+              Full-Stack Developer building real-world web systems with
+              real-time capabilities, reliable backends, and focused user
+              experiences.
+            </p>
+
+            <div class="footer-stats" aria-label="Professional statistics">
+              <div class="footer-stat">
+                <span class="stat-number">15+</span>
+                <span class="stat-text">Projects</span>
+              </div>
+              <div class="footer-stat">
+                <span class="stat-number">2+</span>
+                <span class="stat-text">Years Exp.</span>
+              </div>
+              <div class="footer-stat">
+                <span class="stat-number">100%</span>
+                <span class="stat-text">Satisfaction</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>Navigation</h4>
+              <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>Services</h4>
+              <ul>
+                <li><a href="#skills">Web Development</a></li>
+                <li><a href="#skills">Real-Time Systems</a></li>
+                <li><a href="#skills">Frontend UI</a></li>
+                <li><a href="#contact">Consulting</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>Connect</h4>
+              <ul>
+                <li><a href="mailto:souvikghosh6392@gmail.com">Email</a></li>
+                <li>
+                  <a
+                    href="https://github.com/souvikofficial"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://www.linkedin.com/in/souvikghosh19"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >LinkedIn</a
+                  >
+                </li>
+                <li><a href="tel:+917003058672">Phone</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 Souvik Ghosh. All rights reserved. Built with ❤️ and
+            lots of ☕
+          </p>
+          <div class="footer-socials">
+            <a
+              href="https://github.com/souvikofficial"
+              class="social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+            <a
+              href="https://www.linkedin.com/in/souvikghosh19"
+              class="social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+            <a href="mailto:souvikghosh6392@gmail.com" class="social-link"
+              >Email</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="footer-glow" aria-hidden="true"></div>
+    </footer>
+
+    <!-- Floating Music Player
+    <div
+      class="music-player"
+      id="musicPlayer"
+      role="application"
+      aria-label="Background music player"
+    >
+      <audio id="backgroundMusic" loop preload="metadata">
+        <source src="assets/music/portfolio-song.mp3" type="audio/mpeg" />
+        <source src="assets/music/portfolio-song.wav" type="audio/wav" />
+        Your browser does not support the audio element.
+      </audio>
+
+      <div class="music-controls">
+        <button
+          class="music-btn"
+          id="playPauseBtn"
+          aria-label="Play/Pause music"
+        >
+          <span class="play-icon" aria-hidden="true">▶️</span>
+          <span class="pause-icon" style="display: none" aria-hidden="true"
+            >⏸️</span
+          >
+        </button>
+        <button class="music-btn" id="muteBtn" aria-label="Mute/Unmute music">
+          <span class="unmute-icon" aria-hidden="true">🔊</span>
+          <span class="mute-icon" style="display: none" aria-hidden="true"
+            >🔇</span
+          >
+        </button>
+        <div class="volume-slider">
+          <input
+            type="range"
+            id="volumeSlider"
+            min="0"
+            max="100"
+            value="30"
+            aria-label="Volume control"
+          />
+        </div>
+      </div>
+
+      <div class="music-info">
+        <div class="song-title">Portfolio Theme</div>
+        <div
+          class="progress-bar"
+          role="progressbar"
+          aria-valuenow="0"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-label="Song progress"
+        >
+          <div class="progress" id="progress"></div>
+        </div>
+      </div>
+    </div> -->
+
+    <!-- Live Region for Screen Reader Announcements -->
+    <div
+      id="announcements"
+      aria-live="polite"
+      aria-atomic="true"
+      class="sr-only"
+    ></div>
+
+    <button
+      type="button"
+      class="back-to-top"
+      id="backToTop"
+      aria-label="Back to top"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M12 19V5M12 5L6 11M12 5L18 11"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+  </body>
+</html>
